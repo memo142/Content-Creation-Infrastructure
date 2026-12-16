@@ -1,0 +1,23 @@
+# أسرار وإعدادات محلية
+.env
+.env.*
+*.key
+
+# بيئة بايثون
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# مخرجات ثقيلة مش لازم تترفع
+out/
+voice/*.wav
+visuals/*.png
+visuals/*.jpg
+*.mp4
+*.mov
+
+# نماذج
+models/
+*.ckpt
+*.safetensors
